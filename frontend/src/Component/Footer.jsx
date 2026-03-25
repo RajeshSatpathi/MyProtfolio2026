@@ -31,16 +31,17 @@ function Footer() {
         <div>
           <h3 className="text-lg font-semibold mb-2">Connect</h3>
           <div className="flex gap-4 mt-2 text-xl">
-            <a href="#" className="hover:scale-110 transition">
+            <a href="https://github.com/RajeshSatpathi" className="hover:scale-110 transition">
               <FaGithub />
             </a>
-            <a href="#" className="hover:scale-110 transition">
+            <a href="https://www.linkedin.com/in/rajesh-satpathi-074558218" className="hover:scale-110 transition">
               <FaLinkedin />
             </a>
             <a href="#" className="hover:scale-110 transition">
               <FaTwitter />
             </a>
           </div>
+        <span> Email Address : rajeshsatpathi000@gmail.com</span> 
         </div>
 
       </div>
