@@ -1,4 +1,7 @@
-import projectImg1 from "./assets/projectImg1.png"
+import GNM from "./assets/GNM.png"
+import EMS from "./assets/EMS.png"
+import SWB from "./assets/SWB.png"
+
 import projectImg2 from "./assets/projectImg2.png"
 
 export const projectsData = [
@@ -28,10 +31,11 @@ export const projectsData = [
     ],
 
     category: "Full Stack",
-    image: projectImg1, // add your screenshot
+    image: GNM, // add your screenshot
     github: "https://github.com/RajeshSatpathi/GreenNestMart-web/",
     live: "https://github.com/RajeshSatpathi/GreenNestMart-web/", // if deployed
-    featured: true
+    featured: true,
+    timeStamp:"Nov 2025 - Dec 2025"
   },
 
   {
@@ -60,10 +64,11 @@ export const projectsData = [
     ],
 
     category: "Healthcare",
-    image: projectImg2,
+    image: SWB,
     github: "https://github.com/RajeshSatpathi/swasthaBook",
     live: "https://github.com/RajeshSatpathi/swasthaBook",
-    featured: true
+    featured: true,
+     timeStamp:"jan 2026 - Feb 2026"
   },
 
   {
@@ -91,9 +96,10 @@ export const projectsData = [
     ],
 
     category: "Enterprise App",
-    image: projectImg1,
+    image: EMS,
     github: "https://github.com/RajeshSatpathi/ems-frontend",
     live: "https://github.com/RajeshSatpathi/ems-frontend",
-    featured: false
+    featured: false,
+     timeStamp:"Sep 2025 - Oct 2025"
   }
 ];

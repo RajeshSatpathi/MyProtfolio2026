@@ -25,7 +25,7 @@ function MyEducation() {
             shortText: "HS",
             degreeName: "Higher Secondary Education (H.S)",
             under: "West Bengal Council Of Higher Secondary Education (WBCHSE) ",
-            desc: "Bachelor of Computer Applications (BCA), Sidhu Kanhu Birsha University — CGPA: 8.7 .Gained hands-on experience in coding, project development, and computational problem solving.",
+            desc: "Completed Higher Secondary Education (H.S) in 2018 under West Bengal Council Of Higher Secondary Education (WBCHSE)",
             time: "2016 - 2018"
         },
 

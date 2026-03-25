@@ -31,9 +31,9 @@ function Myproject() {
                                 <div className='p-3'>
                                     <h2 className='text-white text-xl'>{project?.title}</h2>
                                     <h4 className='text-gray-500'>{project.subtitle} </h4>
-                                    <span className='text-blue-600'>sep 2026 - oct 2026</span><br />
+                                    <span className='text-blue-600 '>{project.timeStamp}</span><br />
                                     <span className='bg-green-500 text-white text-xs 
-                                     p-1.5 rounded-full'>{project.category}</span>
+                                     p-1.5 rounded-full '>{project.category}</span>
                                     <p className='text-gray-400 my-3 text-sm'>{project.description}</p>
                                     <div className='flex justify-between'>
                                         <a href={project.github} className='text-purple-400 font-semibold'>Live Demo</a>

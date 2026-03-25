@@ -9,7 +9,7 @@ function Navbar() {
 
             {/* Logo */}
             <div>
-                <h2 className='text-cyan-600  text-xl font-semibold bg-cyan-300 rounded-full p-1.5'>
+                <h2 className='text-cyan-600  text-xl font-semibold bg-cyan-300 rounded-full px-2 py-1.5'>
                     RS
                 </h2>
             </div>

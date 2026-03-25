@@ -8,7 +8,7 @@ import insta from "../assets/insta.png"
 import facebook from "../assets/facebook.png"
 import whatsapp from "../assets/whatsapp.png"
 import { ParticalConfig } from './ParticalJs/ParticalConfig';
-
+import ResumeNew from "../assets/ResumeNew.pdf"
 
 function Hero() {
 
@@ -39,12 +39,18 @@ function Hero() {
                         I Design and develop Responsive websites <br /> that deliver smooth and engaging user
                         expreiences
                     </p>
-                    <button className='py-1.5 px-6 rounded-3xl shadow-2xl
-                     shadow-cyan-500 bg-linear-to-r  from-[#3868C0] to-[#B3A3D2]
-                    text-sm cursor-pointer  my-1
-                     '>Download CV</button><br />
+                    <a href={ResumeNew} download>
+                        <button className='py-1.5 px-6 rounded-3xl shadow-2xl
+                         shadow-cyan-500 bg-linear-to-r from-[#3868C0] to-[#B3A3D2]
+                            text-sm cursor-pointer my-1'>
+                            Download CV
+                        </button>
+                    </a><br />
                     <div className='flex gap-4 my-3'>
-                        <img src={linkndin} alt="" />
+                        <a href="https://www.linkedin.com/in/rajesh-satpathi-074558218" target="_blank" rel="noopener noreferrer">
+                            <img src={linkndin} alt="LinkedIn" />
+                        </a>
+
                         <img src={insta} alt="" />
                         <img src={facebook} alt="" />
                         <img src={whatsapp} alt="" />
