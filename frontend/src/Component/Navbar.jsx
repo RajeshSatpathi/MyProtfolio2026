@@ -10,7 +10,7 @@ function Navbar() {
             {/* Logo */}
             <div>
                 <h2 className='text-cyan-600  text-xl font-semibold bg-cyan-300 rounded-full px-2 py-1.5'>
-                    RS
+                 RS  
                 </h2>
             </div>
 
@@ -66,15 +66,41 @@ function Navbar() {
 
             {/* Mobile Menu */}
             <div
-                className={`absolute top-16 right-0 w-[70%] border z-20 GlassNav text-white 
-                flex flex-col items-center space-y-4 py-4 lg:hidden
-                transform transition-all duration-300 ease-in-out
+                className={`absolute top-16 right-0 w-[50%] border z-20  bg-linear-to-r  from-[#4C139A] to-[#421C71] text-white 
+                flex flex-col items-center space-y-4 py-4 lg:hidden border-none h-screen
+                transform transition-all duration-300 ease-in-out list-none
                 ${menuOpen ? 'translate-x-0 opacity-100' : '-translate-x-full opacity-0 pointer-events-none'}`}
             >
-                <li className='cursor-pointer'>Home</li>
-                <li className='cursor-pointer'>About</li>
-                <li className='cursor-pointer'>Project</li>
-                <li className='cursor-pointer'>Contact</li>
+              <li>
+                    <Link to="home"  onClick={() => setMenuOpen(!menuOpen)} smooth={true}  duration={500} className="cursor-pointer hover:text-cyan-400">
+                        Home
+                    </Link>
+                </li>
+                <li>
+                    <Link to="about"  onClick={() => setMenuOpen(!menuOpen)} smooth={true} duration={500} className="cursor-pointer hover:text-cyan-400">
+                        About
+                    </Link>
+                </li>
+                <li>
+                    <Link to="project"  onClick={() => setMenuOpen(!menuOpen)} smooth={true} duration={500} className="cursor-pointer hover:text-cyan-400">
+                        Project
+                    </Link>
+                </li>
+                   <li>
+                    <Link to="skill"  onClick={() => setMenuOpen(!menuOpen)} smooth={true} duration={500} className="cursor-pointer hover:text-cyan-400">
+                        Skill
+                    </Link>
+                </li>
+                    <li>
+                    <Link to="certificate"  onClick={() => setMenuOpen(!menuOpen)} smooth={true} duration={500} className="cursor-pointer hover:text-cyan-400">
+                        Certificate
+                    </Link>
+                </li>
+                <li>
+                    <Link to="contact"  onClick={() => setMenuOpen(!menuOpen)} smooth={true} duration={500} className="cursor-pointer hover:text-cyan-400">
+                        Contact
+                    </Link>
+                </li>
 
                 <a href='https://github.com/RajeshSatpathi' className='cursor-pointer px-6 py-2
                  rounded-3xl text-white bg-linear-to-r  from-cyan-600 to-blue-700 hover:from-blue-700
