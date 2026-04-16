@@ -78,8 +78,9 @@ function AboutMe() {
       name: "animation"
     },
   ]
+
   return (
-    <div className=' container mx-auto my-5 '>
+    <div className=' container mx-auto my-5 p-5 '>
 
       {/* content section  */}
       <div data-aos="zoom-in" className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-2 p-1 
@@ -90,13 +91,13 @@ function AboutMe() {
         </div>
 
 
-        <div className=' p-2.5' >
+        <div className=' p-5' >
           <h3 className='text-white font-semibold text-xl uppercase'>About Me</h3>
-          <p className='text-gray-500 text-sm my-2'>
+          <p className='text-gray-500 text-sm my-2  '>
             Frontend Developer specializing in React.js and MERN stack, experienced in building scalable, responsive web ap plications with REST API integration, Stripe payments, state management, and role-based dashboards..
             Started with JavaScript, and gradually mastered MongoDB, Express, React, and Node.js to become a full-stack developer. I enjoy solving real-world problems through code.
 
-          </p>
+          </p> 
           <div >
             {
               skillData.map((data)=>(

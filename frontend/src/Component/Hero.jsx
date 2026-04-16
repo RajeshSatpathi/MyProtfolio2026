@@ -29,7 +29,7 @@ function Hero() {
                 init={particlesInit}
                 loaded={particlesLoaded} />
 
-            <div className="relative z-10 mx-5  flex  justify-between items-center max-sm:flex-wrap-reverse h-full text-white text-xl">
+            <div className="relative z-10 mx-5   flex  justify-between items-center max-sm:flex-wrap-reverse h-full text-white text-xl">
                 <div className='' data-aos="fade-right">
                     <h3>Hi , I'm Rajesh Satpathi</h3>
                     <h1 className='lg:text-5xl text-3xl font-bold bg-linear-to-r 
