@@ -5,7 +5,7 @@ function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false)
 
     return (
-        <div className='GlassNav container mx-auto p-2.5  flex justify-between items-center pt-4 relative'>
+        <nav className='GlassNav container mx-auto p-2.5  flex justify-between items-center pt-4 relative lg:w-[97%] md:w-[95%]'>
 
             {/* Logo */}
             <div>
@@ -108,7 +108,7 @@ function Navbar() {
                     GitHub
                 </a>
             </div>
-        </div>
+        </nav>
     )
 }
 

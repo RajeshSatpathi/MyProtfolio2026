@@ -32,7 +32,7 @@ function Hero() {
             <div className="relative z-10 mx-5   flex  justify-between items-center max-sm:flex-wrap-reverse h-full text-white text-xl">
                 <div className='' data-aos="fade-right">
                     <h3>Hi , I'm Rajesh Satpathi</h3>
-                    <h1 className='lg:text-5xl text-3xl font-bold bg-linear-to-r 
+                    <h1 className='xl:text-5xl  lg:text-4xl text-3xl font-bold bg-linear-to-r 
                      from-[#4FCAEB] to-[#2F4FBA] hover:from-blue-700
                     bg-clip-text text-transparent'>Frontend Developer</h1>
                     <p className='lg:text-md  my-1.5 text-gray-400'>
@@ -59,7 +59,7 @@ function Hero() {
                 </div>
                 {/* //image section  */}
                 <div className='flex items-center justify-center  w-100 '>
-                    <img src={profileImg} alt="" className='drop-shadow-2xl max-sm:w-42
+                    <img src={profileImg} alt="" className='drop-shadow-2xl max-sm:w-42 lg:w-64 md:w-56
                      drop-shadow-cyan-600 ' data-aos="fade-left" />
                 </div>
             </div>

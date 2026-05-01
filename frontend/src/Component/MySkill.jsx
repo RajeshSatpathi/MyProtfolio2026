@@ -35,10 +35,10 @@ function MySkill() {
                 />
 
                 {/* content */}
-                <div className="relative z-10 flex items-center justify-center  my-10 flex-wrap gap-10 text-white" data-aos="fade-up">
-                   <img src={frontend} alt="" className="h-100" />
-                   <img src={backend} alt="" className="h-100" />
-                   <img src={others} alt="" className="h-100" />
+                <div className="relative z-10  grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 place-items-center  my-10 gap-5 text-white" data-aos="fade-up">
+                   <img src={frontend} alt="frontend stack" className="h-100" />
+                   <img src={backend} alt="backend stack" className="h-100" />
+                   <img src={others} alt=" others stack" className="h-100" />
 
 
                 </div>

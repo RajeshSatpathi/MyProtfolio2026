@@ -13,10 +13,10 @@ function Contact() {
                     “Projects that blend creativity, logic, and real-world impact.”
                 </p>
             </div><br /><br />
-            <div className='flex justify-center items-center gap-10 my-10 flex-wrap'>
+            <div className='grid md:grid-cols-2 grid-cols-1 place-items-center'>
                 <img src={contactImg} alt="" className='size-72  animate-bounce ' data-aos="fade-right" />
                 <form
-                    className="p-4  max-w-3xl "
+                    className="p-4 w-[90%] "
                     data-aos="fade-up"
                 >
                     {/* Name + Email */}
@@ -24,12 +24,12 @@ function Contact() {
                         <input
                             type="text"
                             placeholder="Name"
-                            className="w-full lg:w-1/2 p-1 px-3 text-sm bg-gradient-to-r from-[#4C139A] to-[#421C71] rounded-3xl text-white outline-none"
+                            className="w-full p-3 text-sm bg-gradient-to-r from-[#4C139A] to-[#421C71] rounded-xl text-white outline-none"
                         />
                         <input
                             type="email"
                             placeholder="Email"
-                            className="w-full lg:w-1/2 p-1 px-3 text-sm bg-gradient-to-r from-[#4C139A] to-[#421C71] rounded-3xl text-white outline-none"
+                            className="w-full p-1 px-3 text-sm bg-gradient-to-r from-[#4C139A] to-[#421C71] rounded-xl text-white outline-none"
                         />
                     </div>
 
@@ -38,7 +38,7 @@ function Contact() {
                         <textarea
                             rows={5}
                             placeholder="Message..."
-                            className="w-full py-2 px-3 text-sm bg-gradient-to-r from-[#4C139A] to-[#421C71] rounded-3xl text-white outline-none resize-none"
+                            className="w-full py-2 px-3 text-sm bg-gradient-to-r from-[#4C139A] to-[#421C71] rounded-xl text-white outline-none resize-none"
                         ></textarea>
                     </div>
 

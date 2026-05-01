@@ -22,11 +22,11 @@ function Myproject() {
                 {/* circle light effect  */}
                 {/* <img src={circleEffect} alt="" className='absolute lg:left-30  opacity-40' /> */}
                 {/* project section  */}
-                <div className='w-full flex justify-center items-center gap-10 flex-wrap' data-aos="fade-down">
+                <div className='w-full grid lg:grid-cols-3 md:grid-cols-2 grid-col-1 place-items-center gap-4 p-3  ' data-aos="fade-down">
                     {
                         projectsData?.map((project, index) => (
 
-                            <div key={index} className='GlassNav w-76 '>
+                            <div key={index} className='GlassNav xl:w-86 lg:w-74  md:w-72 w-74 my-7 '>
                                 <img src={project?.image} alt="" className='mx-auto my-2' />
                                 <div className='p-3'>
                                     <h2 className='text-white text-xl'>{project?.title}</h2>
@@ -36,7 +36,7 @@ function Myproject() {
                                      p-1.5 rounded-full '>{project.category}</span>
                                     <p className='text-gray-400 my-3 text-sm'>{project.description}</p>
                                     <div className='flex justify-between'>
-                                        <a href={project.github} className='text-purple-400 font-semibold'>Live Demo</a>
+                                        <a href={project.live} className='text-purple-400 font-semibold'>Live Demo</a>
                                         <a href={project.github} className='text-green-400 font-semibold'>GitHub</a>
                                     </div>
 
