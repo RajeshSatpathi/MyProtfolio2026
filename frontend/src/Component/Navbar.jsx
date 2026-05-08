@@ -1,17 +1,16 @@
 import React, { useState } from 'react'
 import "./comon.style.css"
    import {Link} from "react-scroll";
+   import logo from "../assets/logo.png"
 function Navbar() {
     const [menuOpen, setMenuOpen] = useState(false)
 
     return (
-        <nav className='GlassNav container mx-auto p-2.5  flex justify-between items-center pt-4 relative lg:w-[97%] md:w-[95%]'>
+        <nav className='GlassNav p-4  flex justify-between items-center fixed w-full'>
 
             {/* Logo */}
             <div>
-                <h2 className='text-cyan-600  text-xl font-semibold bg-cyan-300 rounded-full px-2 py-1.5'>
-                 RS  
-                </h2>
+             <img src={logo} alt="site logo" className='w-40' />
             </div>
 
             {/* Desktop Menu */}
